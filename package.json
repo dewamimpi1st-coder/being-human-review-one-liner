@@ -1,0 +1,1 @@
+{"description":"One funny product review of being a human, star rating included.","license":"MIT","name":"being-human-review-one-liner","private":true,"scripts":{"start":"node --experimental-strip-types main.ts"},"type":"module","version":"1.0.0"}
